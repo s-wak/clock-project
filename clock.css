@@ -1,0 +1,25 @@
+.master_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    height: 90vh;
+    flex-direction: column;
+}
+.clock_container{
+    display: flex;
+    gap: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+
+}
+
+/* .hours{
+} */
+
+.minutes{
+    color: red;
+}
+.seconds{
+    color: green;
+}
